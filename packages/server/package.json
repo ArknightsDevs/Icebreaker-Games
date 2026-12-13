@@ -20,7 +20,7 @@
     "@aue/sdk": "workspace:*",
     "@icebreaker/mode-regular": "workspace:*",
     "es-module-lexer": "3.0.5",
-    "ws": "8.23.0"
+    "ws": "8.23.2"
   },
   "devDependencies": {
     "@aue/sim": "workspace:*",

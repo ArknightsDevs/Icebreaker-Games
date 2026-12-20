@@ -19,8 +19,8 @@
     "@aue/schema": "workspace:*",
     "@aue/sdk": "workspace:*",
     "@icebreaker/mode-regular": "workspace:*",
-    "es-module-lexer": "3.0.5",
-    "ws": "8.23.0"
+    "es-module-lexer": "3.0.6",
+    "ws": "8.23.3"
   },
   "devDependencies": {
     "@aue/sim": "workspace:*",
